@@ -1,3 +1,7 @@
+## Archived
+
+As of December 2026, [Leonardo](https://github.com/DataBiosphere/leonardo) no longer supports Kubernetes and has discontinued usage of this SDK. 
+
 # helm-scala-sdk
 
 Package we're trying to export https://github.com/helm/helm/tree/master/pkg/action
